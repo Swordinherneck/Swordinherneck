@@ -14,7 +14,7 @@
 <br>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Swordinherneck&hide_border=false&background=0D1117&border=30363D&stroke=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=FFFFFF&title_color=FFFFFF&text_color=FFFFFF" width="60%">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Swordinherneck&hide_border=false&background=000000&border=30363D&stroke=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=FFFFFF&title_color=FFFFFF&text_color=FFFFFF" width="60%">
 </p>
 
 <br>
