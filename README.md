@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.pinimg.com/originals/66/f4/f0/66f4f0fc52247e38ec70fff2bb29212f.gif" alt="Bannière de profil" width="100%">
+  <img src="https://i.pinimg.com/originals/4e/71/8c/4e718c34f2b9a2c3c1f0058f5def47f9.gif" alt="Bannière de profil" width="100%">
 </p>
 
 <br>
