@@ -4,10 +4,6 @@
 
 <br>
 
-
-
-<br>
-
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Swordinherneck&hide_border=false&background=0D1117&border=30363D&stroke=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=C9D1D9" width="60%">
 </p>
@@ -16,6 +12,14 @@
 
 <p align="center">
   <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31mqohyk33w46x3tvncofofrt6em&theme=spotify&count=1&unique=1&duration=1">
+</p>
+
+<br>
+
+<p align="center">
+  <a href="https://discord.com/users/249538105269288960">
+    <img src="https://lanyard.cnrad.dev/api/249538105269288960?showDisplayName=true&bg=000000" alt="Discord Presence" />
+  </a>
 </p>
 
 <br>
@@ -51,8 +55,6 @@
 </p>
 
 <br>
-<br>
-
 <br>
 
 <p align="center">
