@@ -5,9 +5,9 @@
 <br>
 
 <div align="center">
-  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31mqohyk33w46x3tvncofofrt6em&theme=spotify&count=1&unique=1&duration=1" width="49%">
+  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31mqohyk33w46x3tvncofofrt6em&count=1&unique=1&duration=1&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=1DB954" width="49%">
   <a href="https://discord.com/users/249538105269288960">
-    <img src="https://lanyard.cnrad.dev/api/249538105269288960?showDisplayName=true&bg=000000&hideActivity=true" width="49%" alt="Discord Presence" />
+    <img src="https://lanyard.cnrad.dev/api/249538105269288960?showDisplayName=true&bg=000000" width="49%" alt="Discord Presence" />
   </a>
 </div>
 
