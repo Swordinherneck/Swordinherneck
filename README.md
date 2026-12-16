@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/Swordinherneck"><img src="https://img.shields.io/badge/-FF0000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://discord.com/users/249538105269288960"><img src="https://img.shields.io/badge/-FF0000?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://steamcommunity.com/id/baratineurs//"><img src="https://img.shields.io/badge/-FF0000?style=for-the-badge&logo=steam&logoColor=white" alt="Steam"></a>
+  <a href="https://steamcommunity.com/profiles/76561198617249291/"><img src="https://img.shields.io/badge/-FF0000?style=for-the-badge&logo=steam&logoColor=white" alt="Steam"></a>
 </p>
 
 <p align="center">
