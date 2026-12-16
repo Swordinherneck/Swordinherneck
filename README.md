@@ -1,4 +1,4 @@
-<h1 align="center">Nunu</h1>
+<h1 align="center">👋Hello ! I'm Nunu 👋</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF0000&center=true&vCenter=true&width=600&lines=19+y.o+Dev+but+want+to+learn+more;Why+do+devs+hate+nature%3F+Too+many+bugs;helloworld%28%22print%22%29;i+can+speak+french%2C+english%2C+russian" alt="Typing" />
