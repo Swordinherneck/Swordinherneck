@@ -13,7 +13,6 @@
 <p align="center">
   <img src="https://img.shields.io/github/followers/Swordinherneck?style=for-the-badge&color=FF0000&labelColor=000000&label=FOLLOWERS" alt="Followers">
   <img src="https://img.shields.io/github/stars/Swordinherneck?style=for-the-badge&color=FF0000&labelColor=000000&label=STARS" alt="Stars">
-  <img src="https://img.shields.io/github/repos/Swordinherneck?style=for-the-badge&color=FF0000&labelColor=000000&label=REPOS" alt="Repos">
   <img src="https://komarev.com/ghpvc/?username=Swordinherneck&style=for-the-badge&color=FF0000&labelColor=000000&label=VISITORS" alt="Visitors">
 </p>
 
