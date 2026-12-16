@@ -7,21 +7,20 @@
 <p align="center">
   <a href="https://github.com/Swordinherneck"><img src="https://img.shields.io/badge/-FF0000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://discord.com/users/249538105269288960"><img src="https://img.shields.io/badge/-FF0000?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://steamcommunity.com/profiles/76561198800000000"><img src="https://img.shields.io/badge/-FF0000?style=for-the-badge&logo=steam&logoColor=white" alt="Steam"></a>
-  <a href="https://euw.lol"><img src="https://img.shields.io/badge/-FF0000?style=for-the-badge&logo=riotgames&logoColor=white" alt="Riot"></a>
+  <a href="https://steamcommunity.com/profiles/76561198617249291/"><img src="https://img.shields.io/badge/-FF0000?style=for-the-badge&logo=steam&logoColor=white" alt="Steam"></a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/Swordinherneck?style=for-the-badge&color=FF0000&labelColor=000000&label=FOLLOWERS" alt="Followers">
   <img src="https://img.shields.io/github/stars/Swordinherneck?style=for-the-badge&color=FF0000&labelColor=000000&label=STARS" alt="Stars">
-  <img src="https://img.shields.io/github/commit-activity/y/Swordinherneck?style=for-the-badge&color=FF0000&labelColor=000000&label=COMMITS" alt="Commits">
+  <img src="https://img.shields.io/github/repos/Swordinherneck?style=for-the-badge&color=FF0000&labelColor=000000&label=REPOS" alt="Repos">
   <img src="https://komarev.com/ghpvc/?username=Swordinherneck&style=for-the-badge&color=FF0000&labelColor=000000&label=VISITORS" alt="Visitors">
 </p>
 
 <br>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Swordinherneck&hide_border=false&background=000000&border=30363D&stroke=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=FFFFFF&title_color=FFFFFF&text_color=FFFFFF" width="60%">
+  <img src="https://streak-stats.demolab.com/?user=Swordinherneck&hide_border=false&background=000000&border=30363D&stroke=FF0000&ring=FF0000&fire=FF0000&currStreakLabel=FF0000&sideLabels=FF0000&dates=FF0000&title_color=FF0000&text_color=FF0000" width="60%">
 </p>
 
 <br>
@@ -77,7 +76,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white" alt="nVIDIA">
   <img src="https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white" alt="Steam">
-  <img src="https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white" alt="Riot Games">
   <img src="https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139" alt="Portfolio">
 </p>
 
