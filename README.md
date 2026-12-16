@@ -4,6 +4,8 @@
 
 <br>
 
+[![GitHub Streak](https://streak-stats.demolab.com/?user=DenverCoder1)](https://git.io/streak-stats)
+
 <div align="center">
   <a href="https://discord.com/users/249538105269288960">
     <img src="https://lanyard.cnrad.dev/api/249538105269288960?showDisplayName=true&bg=000000&hideActivity=true" width="49%" alt="Discord Presence" />
